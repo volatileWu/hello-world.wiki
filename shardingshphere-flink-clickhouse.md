@@ -1,0 +1,10 @@
+shardingshphere
+分布式事务
+转为分片键查询
+clickhouse
+数据分片后的查询：
+minmax，适合范围查询，如时间，
+set()适合基数小的in查询，如省市区，
+bloom_filter，适合非主键的二级索引equals
+倒排索引，适合like
+...
