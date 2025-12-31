@@ -11,3 +11,5 @@
 * 向TC注册，并拿全局锁
 * 提交业务事务和UNDO_LOG
 2. TCC模式，业务上需要写三个方法
+try, commit, cancel
+3. 可以开启fence，保护cacel比try早来
