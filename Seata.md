@@ -12,4 +12,5 @@
 * 提交业务事务和UNDO_LOG
 2. TCC模式，业务上需要写三个方法
 try, commit, cancel
+* 具体实现一个接口，prepare, commit, rollack，在prepare上标注@TwoPhaseTrasaction，在参数上标@BusinessActionContextParameter，在上下文中传递参数，取的时候用context.get(key)
 3. 可以开启fence，保护cacel比try早来
