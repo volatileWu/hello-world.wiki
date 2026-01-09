@@ -1,0 +1,3 @@
+exactly-once
+flink前置rocketMQ或kafka，可以在故障时，指定位点重新消费
+后置rocketMQ或kafka，是依赖事务消息
